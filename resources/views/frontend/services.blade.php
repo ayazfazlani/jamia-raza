@@ -22,7 +22,7 @@
             {{ $service->description }}
            </p>
            <div class="row-links mt-4">
-                <a class="btn article-btn btn-info display-7" href="{{ $service->id }}"><strong>{{ __('frontend.read_more') }}</strong></a>
+                <a class="btn article-btn btn-info display-7" href="{{ route('frontend.single.services', $service->id) }}"><strong>{{ __('frontend.read_more') }}</strong></a>
            </div>
          </div>
        </div>
